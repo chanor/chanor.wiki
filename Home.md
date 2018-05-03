@@ -23,7 +23,7 @@ make install
 缺少依赖所致，安装即可：yum -y install zlib*
 
 6. 此时没有覆盖老版本，再将原来/usr/bin/python链接改为别的名字
-mv /usr/bin/python /usr/bin/python2
+mv /usr/bin/python /usr/bin/python2.7
 　　
 7. 再建立新版本python的链接
 ln -s /usr/local/python3/bin/python3  /usr/bin/python
@@ -31,3 +31,12 @@ ln -s /usr/local/python3/bin/python3  /usr/bin/python
 这个时候输入
 python -V
 Python 3.6.5
+
+8. 升级python后yum不可用的解决方案
+vim /usr/bin/yum
+将文件头部的#!/usr/bin/python改为#!/usr/bin/python2.7
+
+9. 装pip
+https://pip.pypa.io/en/stable/installing/
+curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py
+python get-pip.py
