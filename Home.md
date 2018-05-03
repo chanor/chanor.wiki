@@ -24,8 +24,8 @@ make install
 mv /usr/bin/python /usr/bin/python2
 　　
 7. 再建立新版本python的链接
-ln -s /usr/local/python3/bin/python3/usr/bin/python
+ln -s /usr/local/python3/bin/python3  /usr/bin/python
 　　
 这个时候输入
 python -V
-Python 3.3.0
+Python 3.6.5
