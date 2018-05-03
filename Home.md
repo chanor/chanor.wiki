@@ -19,6 +19,8 @@ mkdir /usr/local/python3
 ./configure --prefix=/usr/local/python3
 make
 make install
+遇到报错：zipimport.ZipImportError: can't decompress data; zlib not available make: *** [install] 错误 1)
+缺少依赖所致，安装即可：yum -y install zlib*
 
 6. 此时没有覆盖老版本，再将原来/usr/bin/python链接改为别的名字
 mv /usr/bin/python /usr/bin/python2
