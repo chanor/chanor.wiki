@@ -1,5 +1,8 @@
 # 从0到1搭建环境
 ## 装python 3.0以上
+0. 升级gcc
+yum -y install gcc
+
 1. 首先下载源tar包
 wget http://www.python.org/ftp/python/3.6.5/Python-3.6.5.tgz
 
@@ -25,13 +28,4 @@ ln -s /usr/local/python3/bin/python3/usr/bin/python
 　　
 这个时候输入
 python -V
-　　
-就会显示出python的新版本信息
-[idolaoxu@localhost home]# python -V
 Python 3.3.0
-
-作者：IDO老徐
-链接：https://www.jianshu.com/p/e422ea96c376
-來源：简书
-著作权归作者所有。商业转载请联系作者获得授权，非商业转载请注明出处。
-2、装
